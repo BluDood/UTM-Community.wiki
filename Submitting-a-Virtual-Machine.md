@@ -53,14 +53,15 @@ Visit [this URL](https://github.com/BluDood/UTM-Community/fork) and click "Creat
 ## Creating the file structure
 This is the target file structure:
 ```
-Machine/
-  Machine.zip
+machine-name/
+  machine-name.zip
   info.json
   assets/
     screenshot.png
 ```
-Your files must be placed **exactly** like this. All the files should be present, no more no less.
-1. Create a new folder with the name of your VM and enter it.
+Your files must be placed **exactly** like this. All the files should be present, no more no less.<br>
+The machine name must be lowercased, and only include letters, numbers, hyphens, underscores and dots. This only applies to the folders and files in the structure, not your actual machine name within UTM.
+1. Create a new folder with the machine name and enter it.
 2. Move your zipped UTM machine into this folder. It must be named exactly the same as the folder, with `.zip` at the end.
 3. Download [the info.json template](https://github.com/BluDood/UTM-Community/raw/main/info.json) and move it to the folder
 4. Create an `assets` folder, and move your `screenshot.png` into it.
