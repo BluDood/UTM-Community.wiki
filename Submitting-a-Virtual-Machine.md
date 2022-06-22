@@ -19,7 +19,8 @@ These should only be templates, not fully installed machines. The machine should
 You should provide easy-to-follow steps, which are explaining enough to not need any help. Some great examples to follow are the official UTM templates. [Example](https://mac.getutm.app/gallery/windows-xp#installation)
 6. **Must be tested working before submitted**<br>
 You should follow the steps you wrote down and test that it indeed works before submitting.
-<br>
+
+
 **Multiple reported issues with your template may lead to it being removed!**
 
 ## Preparing the machine for upload
